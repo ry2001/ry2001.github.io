@@ -26,7 +26,7 @@ export default function AboutMe() {
               <li>Responsible AI</li>
               <li>Multimodal understanding</li>
               <li>Multimodal generation</li>
-              <li>Agentic AI</li>
+              <li>Multi-agent systems</li>
             </ul>
           </div>
         </div>
@@ -69,6 +69,21 @@ export default function AboutMe() {
             <p className="font-burtons text-5xl p-10 text-center">News</p>
             <div className="bg-blue-100 overflow-y-auto max-h-96">
               <ul className="list-inside">
+                <li>
+                  <p className="border-x border-y border-gray-500 p-2">
+                    <strong>Dec 2026:</strong> Our paper had been accepted to Nature Communications AI and Computing!
+                  </p>
+                </li>
+                <li>
+                  <p className="border-x border-y border-gray-500 p-2">
+                    <strong>Sept 2026:</strong> One paper had been accepted to EMNLP 2026 MRL Workshop!
+                  </p>
+                </li>
+                <li>
+                  <p className="border-x border-y border-gray-500 p-2">
+                    <strong>Aug 2026:</strong> One paper had been accepted to EMNLP 2026!
+                  </p>
+                </li>
                 <li>
                   <p className="border-x border-y border-gray-500 p-2">
                     <strong>Jun 2026:</strong> Invited tutorial session for DSO World of Science on "Panels of Deception: Visual Narrative Attacks on Multimodal Large Language Models"

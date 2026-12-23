@@ -36,11 +36,29 @@ export const publicationData = [
     id: 4,
     year: 2026,
     title:
-      "Structured Visual Narratives Undermine Safety Alignment in Multimodal Large Language Models (Under Review)",
+      "Structured Narratives Undermine Safety Alignment in Multimodal Large Language Models",
     citation:
-      "Tan, R. Y., Hu, Y., & Lee, R. K. W. (2026). Structured Visual Narratives Undermine Safety Alignment in Multimodal Large Language Models. arXiv preprint arXiv:2603.21697.",
+      "Tan, R. Y., Hu, Y., & Lee, R. K. W. (2026). Structured Narratives Undermine Safety Alignment in Multimodal Large Language Models. arXiv preprint arXiv:2603.21697.",
     urls: ["https://github.com/Social-AI-Studio/ComicJailbreak", "https://arxiv.org/abs/2603.21697"],
   },
+  {
+    id: 5,
+    year: 2026,
+    title:
+      "CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia",
+    citation:
+      "Tan, B. C. Z., Weihua, Z., Doan, T. T., Doan, B. N., Peh, J. W., Yi, X., ... & Lee, R. K. W. (2026, October). CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (pp. 22497-22550).",
+    urls: ["https://aclanthology.org/2026.emnlp-main.976.pdf"],
+  },
+  {
+    id: 6,
+    year: 2026,
+    title:
+      "CulturalRiddles: A Multicultural Benchmark of Riddles",
+    citation:
+      "Nguyen, M. C., Hu, T., Anbalagan, V., Gagnier, H., Sadeghi, P., Abdou, F., ... & Shihab, I. (2026). CulturalRiddles: A Multicultural Benchmark of Riddles. arXiv preprint arXiv:2610.29968.",
+    urls: ["https://arxiv.org/abs/2610.29968"],
+  }
 ];
 
 export default publicationData;
